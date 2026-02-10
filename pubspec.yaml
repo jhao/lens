@@ -1,0 +1,23 @@
+name: lens
+description: LENS (转见) Demo App - Emotion first aid and cognitive training.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_riverpod: ^2.5.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.19.0
+  flutter_tts: ^3.8.5
+  uuid: ^4.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
